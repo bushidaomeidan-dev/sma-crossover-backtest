@@ -10,14 +10,14 @@ const mono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "双均线交叉公开回测 · SMA Crossover Backtest",
+  title: "SMA Crossover Backtest · 双均线交叉公开回测",
   description:
     "A reproducible bilingual backtest of a 50/200-day moving-average crossover on BTC, ETH, and SOL. Simulation only. Not investment advice.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="zh-Hans" className={`${mono.variable} h-full antialiased`}>
+    <html lang="en" className={`${mono.variable} h-full antialiased`}>
       <body className="min-h-full">{children}</body>
     </html>
   );
