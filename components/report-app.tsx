@@ -24,7 +24,7 @@ export function ReportApp() {
 }
 
 function ReportView({ report }: { report: Report }) {
-  const [lang, setLang] = useState<Lang>("zh");
+  const [lang, setLang] = useState<Lang>("en");
   const [view, setView] = useState("portfolio");
   const t = copy[lang];
   const meta = report.meta;
