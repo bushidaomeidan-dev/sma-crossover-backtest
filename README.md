@@ -4,6 +4,8 @@
 
 这是历史模拟，不是投资建议，也不是实盘。
 
+在线阅读这份静态报告，不用在本地构建：[https://bushidaomeidan-dev.github.io/sma-crossover-backtest/](https://bushidaomeidan-dev.github.io/sma-crossover-backtest/)
+
 ## 策略与区间
 
 - 数据：Binance 公开历史归档 [data.binance.vision](https://data.binance.vision/) 的现货日线（`BTCUSDT`、`ETHUSDT`、`SOLUSDT`）。不使用 API 密钥，不连接任何下单接口。`api.binance.com` 在部分网络会返回 451，所以下载走官方归档。
@@ -70,6 +72,8 @@ npm run build
 
 产物在 `out/`。用任意静态文件服务器打开。不要用 `file://` 直接打开，脚本路径对不上。
 
+这条本地构建不带路径前缀，`out/` 仍从站点根目录打开。GitHub Pages 用同一次 `npm run build`，但设置 `GITHUB_PAGES=true`：这时 `basePath` 和 `assetPrefix` 是 `/sma-crossover-backtest`，并打开 `trailingSlash`。在线地址是 [https://bushidaomeidan-dev.github.io/sma-crossover-backtest/](https://bushidaomeidan-dev.github.io/sma-crossover-backtest/)。
+
 ## 免责声明
 
 本仓库全部结果来自历史数据回测与模拟，只用于学习和展示方法。不构成投资建议，不构成买卖要约。过去的表现不能预测未来收益。这里没有交易所账户，没有交易密钥，不会发送订单，也不进行实盘交易。
@@ -91,6 +95,8 @@ npm run build
 A static report, plus the code that builds it from real prices. The strategy was frozen before any performance number was computed: a daily 50/200 simple moving-average crossover, long only, with the signal known at the close and the fill on the next bar's open, compared with buy-and-hold. Nothing was tuned to make the curve look better. Some comparisons win. One important one does not.
 
 This is a historical simulation. It is not investment advice and it is not live trading.
+
+Read the static report without a local build: [https://bushidaomeidan-dev.github.io/sma-crossover-backtest/](https://bushidaomeidan-dev.github.io/sma-crossover-backtest/)
 
 ## Strategy and period
 
@@ -157,6 +163,8 @@ npm run build
 ```
 
 The site is written to `out/`. Serve that directory with any static file server. Do not open it with `file://`; the asset paths will not resolve.
+
+That local build has no path prefix, so `out/` is still served from the site root. GitHub Pages runs the same `npm run build` with `GITHUB_PAGES=true`, which sets `basePath` and `assetPrefix` to `/sma-crossover-backtest` and turns on `trailingSlash`. The published report is [https://bushidaomeidan-dev.github.io/sma-crossover-backtest/](https://bushidaomeidan-dev.github.io/sma-crossover-backtest/).
 
 ## Disclaimer
 

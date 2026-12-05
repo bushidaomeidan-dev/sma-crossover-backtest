@@ -1,5 +1,11 @@
 import type { NextConfig } from "next";
 
+// GitHub Pages serves this project site at /sma-crossover-backtest/.
+// Leave the prefix off unless GITHUB_PAGES=true, so `npm run dev` and a
+// root `npm run build` stay the way the README describes.
+const pagesBasePath =
+  process.env.GITHUB_PAGES === "true" ? "/sma-crossover-backtest" : "";
+
 const nextConfig: NextConfig = {
   // A static report. Cache Components and partial prefetching are not
   // supported with `output: "export"`.
@@ -18,6 +24,13 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  ...(pagesBasePath
+    ? {
+        basePath: pagesBasePath,
+        assetPrefix: pagesBasePath,
+        trailingSlash: true,
+      }
+    : {}),
 };
 
 export default nextConfig;
