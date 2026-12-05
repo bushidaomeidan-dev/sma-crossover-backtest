@@ -1,0 +1,36 @@
+{
+  "source": "https://data.binance.vision/",
+  "docs": "https://github.com/binance/binance-public-data",
+  "note": "Public archive only. No API key and no order endpoint.",
+  "interval": "1d",
+  "timezone": "UTC",
+  "start": "2017-08-17",
+  "end": "2026-11-30",
+  "downloaded_at": "2026-12-05T05:10:10Z",
+  "symbols": {
+    "BTCUSDT": {
+      "rows": 3393,
+      "first": "2017-08-17",
+      "last": "2026-11-30",
+      "missing_days": 0,
+      "sha256": "b2be8f73a9accfd19bcd703996685fceb60be92b9f0425f7304db6abc39f01f9",
+      "path": "data/raw/BTCUSDT.csv"
+    },
+    "ETHUSDT": {
+      "rows": 3393,
+      "first": "2017-08-17",
+      "last": "2026-11-30",
+      "missing_days": 0,
+      "sha256": "6aafe9b53f5ce9219b67f6e84d0acf4852f6558e72b731ea71c9e2ea4579e957",
+      "path": "data/raw/ETHUSDT.csv"
+    },
+    "SOLUSDT": {
+      "rows": 2303,
+      "first": "2020-08-11",
+      "last": "2026-11-30",
+      "missing_days": 0,
+      "sha256": "d5b60000aebae06a6fdbbbb4c1dc8ce0c7fc11c1260e18b948bf22cc3557edcc",
+      "path": "data/raw/SOLUSDT.csv"
+    }
+  }
+}

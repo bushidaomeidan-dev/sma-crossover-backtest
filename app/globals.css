@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-paper: #f3efe6;
+  --color-paper-2: #f7f4ee;
+  --color-ink: #1c1916;
+  --color-muted: #5e584e;
+  --color-line: #ddd4c6;
+  --color-strategy: #143f4a;
+  --color-benchmark: #8d7d68;
+  --color-down: #8e342c;
+  --color-up: #1d5a42;
+  --color-banner: #f4e6cf;
+  --color-banner-ink: #5c3b16;
+  --font-sans: "Noto Sans SC", "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-serif: "Noto Serif SC", "Noto Serif CJK SC", "Songti SC", serif;
+  --font-mono: var(--font-mono-face), ui-monospace, monospace;
+}
+
+html {
+  color-scheme: light;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+}
+
+.num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 2px;
+}
+
+.report-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+.report-table th {
+  padding: 0.55rem 0.65rem;
+  border-bottom: 1px solid var(--color-line);
+  color: var(--color-muted);
+  font-weight: 500;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.report-table td {
+  padding: 0.6rem 0.65rem;
+  border-bottom: 1px solid var(--color-line);
+  vertical-align: top;
+}
+
+.report-table th.num,
+.report-table td.num {
+  text-align: right;
+}
+
+.report-table tbody tr {
+  cursor: pointer;
+}
+
+.report-table tbody tr:hover td {
+  background: #f7f1e4;
+}
+
+.report-table tbody tr.is-selected td {
+  background: #f4e6cf;
+}
+
+.report-table tbody tr:focus-visible {
+  outline: 2px solid var(--color-strategy);
+  outline-offset: -2px;
+}
+
+.plain-table tbody tr {
+  cursor: default;
+}
+
+.plain-table tbody tr:hover td,
+.plain-table tbody tr.is-selected td {
+  background: transparent;
+}
+
+@media print {
+  .no-print {
+    display: none;
+  }
+
+  body {
+    background: white;
+  }
+
+  a {
+    text-decoration: none;
+  }
+}
